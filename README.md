@@ -1,6 +1,6 @@
 # Unreal Engine - MacOS
 
-[![Unreal Engine Logo](Images/unreal-engine.png)](https://www.unrealengine.com/)
+[![Custom VR Template](https://res.cloudinary.com/willblake01/image/upload/q_auto/f_auto/v1770249584/portfolio/virtual-reality/custom-vr-template.webp)](https://www.unrealengine.com/)
 
 This custom VR template takes the base VR template and makes the following changes:
 
